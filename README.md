@@ -6,11 +6,8 @@
 <h4 align="center">Passionate Full Stack App Developer seeking fulltime opportunities. I'm interested in App development and working on random project in my free time.</h4>
 
 
-
-  * **🌱 I’m currently focused on**: Advanced **Backend Architectures** and **Generative AI** integration, including LangGraph, Agentic workflows, and RAG pipelines.
-  * **💬 Ask me about**: **Flutter Development**, building **AI-driven microservices** with Node.js, or implementing real-time audio processing and LLM safety guardrails.
-  * **📫 How to reach me**: **manas.gupta.2014@gmail.com**.
-  * **📄 My Full Experience**: [View My Resume](https://drive.google.com/file/d/1W9W_3fsJLCaSVAz-c5GQ0tkzINf-jrPY/view?usp=sharing).
+  *  I’m currently focused on**: Advanced **Backend Architectures** and **Generative AI** integration, including LangGraph, Agentic workflows, and RAG pipelines.
+  *  Ask me about**: **Flutter Development**, building **AI-driven microservices** with Node.js, or implementing real-time audio processing and LLM safety guardrails.
 
 - 📫 How to reach me **manas.gupta.2014@gmail.com**
 
