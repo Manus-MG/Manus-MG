@@ -7,15 +7,14 @@
 
 
 
-- 🌱 I’m currently learning **Backend part**
-
-- 👯 I’m looking to collaborate on **Flutter Projects**
-
-- 💬 Ask me about **Flutter**
+  * **🌱 I’m currently focused on**: Advanced **Backend Architectures** and **Generative AI** integration, including LangGraph, Agentic workflows, and RAG pipelines.
+  * **💬 Ask me about**: **Flutter Development**, building **AI-driven microservices** with Node.js, or implementing real-time audio processing and LLM safety guardrails.
+  * **📫 How to reach me**: **manas.gupta.2014@gmail.com**.
+  * **📄 My Full Experience**: [View My Resume](https://drive.google.com/file/d/1W9W_3fsJLCaSVAz-c5GQ0tkzINf-jrPY/view?usp=sharing).
 
 - 📫 How to reach me **manas.gupta.2014@gmail.com**
 
-- 📄 Know about my experiences [Drive Link](https://drive.google.com/file/d/1_b_1M72o38Sj-H1KYdq-PwIRBuK17Rvb/view?usp=sharing)
+- 📄 Know about my experiences [Drive Link](https://drive.google.com/file/d/1W9W_3fsJLCaSVAz-c5GQ0tkzINf-jrPY/view?usp=sharing)
 
 ---
 
