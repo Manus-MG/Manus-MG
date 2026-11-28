@@ -28,4 +28,4 @@ Software Engineer at [OnFinance AI](https://onfinance.ai), building AI agents fo
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/manus-gupta/) · [Portfolio](https://mg-portfolio-lake.vercel.app/) · [LeetCode](https://leetcode.com/manas_ji) · [CodeChef](https://www.codechef.com/users/manasji) · manas.gupta.2014@gmail.com
+[Resume](https://drive.google.com/file/d/1W9W_3fsJLCaSVAz-c5GQ0tkzINf-jrPY/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/manus-gupta/) · [Portfolio](https://mg-portfolio-lake.vercel.app/) · [LeetCode](https://leetcode.com/manas_ji) · [CodeChef](https://www.codechef.com/users/manasji) · manas.gupta.2014@gmail.com
